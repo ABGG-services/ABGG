@@ -1,12 +1,12 @@
 # Get on Board \- ABGG’s end of the year main event\!
 
-When:  Sat 5 Dec - 11am to 10pm (come along anytime)
+**When:**  Sat 5 Dec - 11am to 10pm (come along anytime)
 
-Where: North Adelaide Community Centre (176 Tynte St, Nth Adelaide)
+**Where:** North Adelaide Community Centre (176 Tynte St, Nth Adelaide)
 
-Cost: Free event. Please bring money for the raffle and drinks ($2 a can). 
+**Cost:** Free event. Please bring money for the raffle and drinks ($2 a can). 
 
-What to bring: You can bring your own games or borrow others from the public area. Pizzas will be available from 5pm donated by the ABGG
+**What to bring:** You can bring your own games or borrow others from the public area. Pizzas will be available from 5pm donated by the ABGG
 
 # Contents
 
