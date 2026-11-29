@@ -8,7 +8,7 @@
 4. Other competitions during the day  
 5. Play brand new games whilst meeting their Designers
 
-1) ## Schedule
+## (1) Schedule
 
 | 11am | Welcome aboard \- Doors open |
 | :---- | :---- |
