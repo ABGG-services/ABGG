@@ -69,13 +69,9 @@ On the day there will be 6 brand new games that you’ll be able to try. Below a
 
 Videography is a fast card-shedding game about your favourite stories. Play cards based on the characters, settings, genre and key elements in movies, TV shows, anime, novels and other pieces of narrative media. There is no turn order in Videography, jump in and play a card at any time. The first player to play all their cards wins.
 
-# 
-
 ### Digbone\! (11am \- 1pm)
 
 You are a dog. You love bones\! Dig through the cards and be the first dog to collect the bones. But be careful, the other dogs are just one card away from finding a bone. Digbone\! is a card game for 2-4 players. Players will take turns playing a card to one of two piles. This will let them dig through the opposite pile in search of the valuable Bone cards. First player to add the required number of Bone cards to their hand wins.
-
-### 
 
 ### Coaster Kingdom (1pm \- 3.30pm)
 
@@ -89,5 +85,4 @@ In Island Heights, players take turns placing tiles to grow the island and build
 
 Collecting precious gems is your calling. It’s fun, and easy to do. You just pick them up and pop them into your bag. Unfortunately you aren’t the only one. Everyone else wants gems too. And they’ll play dirty to get them, like throwing sand into your bag to make less room for gems. In Gem Drop you choose a gem configuration from a selection, draw it into your bag, and create sets of linked gems to send sand to your opponents bags. Fill your bag so you can’t fit a gem in and you bust. Last collector standing wins\! 
 
-## 
 
