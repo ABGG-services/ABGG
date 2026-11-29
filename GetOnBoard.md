@@ -42,8 +42,8 @@ The prizes include (In no particular order):
 | **Board Game Master (BGM)** has donated 3 board games:  https\://www\.boardgamemaster.com.au/  | Compile: Aux 2 Knitting Circle: A Calico Game Ragnarocks |
 | **The Lost Dice** is offering: https\://www\.thelostdice.com/ |  \$100 gift voucher |
 | **Games World** is offering: https\://www\.gamesworld.com.au/catalogue/ |  \$50 gift voucher |
-| **ABGG** have donated these prizes:  https\://abgg.au/ | 1 Family pass for the National Railway museum gift voucher Orloj Saltfjord The Gang High Stakes Ed The Old Kings Crown |
-| Other games donated to the ABGG:  | Bitoku\ Pandemic Rapid Response |
+| **ABGG** have donated these prizes:  https\://abgg.au/ | 1 Family pass for the National Railway museum gift voucher - Orloj - Saltfjord - The Gang High Stakes Ed - The Old Kings Crown |
+| Other games donated to the ABGG:  | Bitoku - Pandemic Rapid Response |
 
 ## (3) Enter any of the 3 Tournaments
 
