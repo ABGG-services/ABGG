@@ -1,0 +1,93 @@
+# Get on Board \- ABGG’s end of the year main event\!
+
+# Contents
+
+1. Schedule  
+2. Raffle prizes and cost  
+3. Enter any of the 3 tournaments  
+4. Other competitions during the day  
+5. Play brand new games whilst meeting their Designers
+
+1) ## Schedule
+
+| 11am | Welcome aboard \- Doors open |
+| :---- | :---- |
+| 11am \- 6pm | Meet and Play with the designers of:  Videography (11am \- 1.30pm) Digbone (11am \- 1pm) Coaster Kingdom (1pm \- 3.30pm) *TBC on the day* (1.30pm \- 4pm) Island Heights (3.30pm \- 6pm) Gem Drop (4pm \- 6pm) |
+| 11am \- 7pm | Enter the Raffle \- many great prizes donated by Asmodee, Board Game Master, The Lost Dice, Games World, ABGG attendees and ABGG |
+| 11.30am | Announcements (Stage) We’ll kick things off with some important info about the day. |
+| 1pm \- 8pm | Blood on the Clocktower (Backroom) This is a hidden-role social deduction game for 5 to 20 players (plus a Storyteller). Set in the haunted town of Ravenswood Bluff, players split into Good and Evil teams to deduce and execute the Demon before evil takes *Created by Steven Medway and published by The Pandemonium Institute.* |
+| 12.45pm \- 7.30pm | Take part in any of these tournaments (Stage): Ticket to Ride Poland (1pm start) Flamme Rouge (2.30pm start) Metro (6pm start) Please meet 15 mins before comp begins |
+| 5pm | Pizza Delivery\! (Dining Carriage/ Kitchen) Dinner’s here\! Grab a slice and recharge for the evening fun.  |
+| 7:30pm | Announcements and Prizes (Stage) Jar Guess Results: Find out how close (or far\!) you were. Main Raffle Draw: Raffle winners will be announced |
+| 8pm | Late Night Express board game (Backroom) Two Rooms and a Boom |
+| 10:00pm | This event terminates here. Thank you and Goodbye\! |
+
+##  (2) Raffle Prizes and Cost
+
+**Cost per ticket:** 1 for \$5 OR 3 for \$10
+
+Thanks to the many contributors to this event’s Raffle, we now have **17 prizes**.  
+The prizes include (In no particular order):
+
+| Asmodee has donated 5 board games:  https\://www\.vrdistribution.com.au/hello | Magical Athlete Ninjago Destiny's Bounty Octocube Pergola The Lord of The Rings (The Two Towers Trick Taking Game) |
+| :---- | :---- |
+| **Board Game Master (BGM)** has donated 3 board games:  https\://www\.boardgamemaster.com.au/  | Compile: Aux 2 Knitting Circle: A Calico Game Ragnarocks |
+| **The Lost Dice** is offering: https\://www\.thelostdice.com/ |  \$100 gift voucher |
+| **Games World** is offering: https\://www\.gamesworld.com.au/catalogue/ |  \$50 gift voucher |
+| **ABGG** have donated these prizes:  https\://abgg.au/ | 1 Family pass for the National Railway museum gift voucher Orloj Saltfjord The Gang High Stakes Ed The Old Kings Crown |
+| Other games donated to the ABGG:  | Bitoku Pandemic Rapid Response |
+
+## (3) Enter any of the 3 Tournaments
+
+There will be 3 Tournaments during the day will be:
+
+* Poland (Ticket to Ride) @ 1pm start  
+* Flamme Rouge (6 Pairs) @ 2.30pm start  
+* Metro @ 6pm start
+
+Each tournament will have prizes for the winners and runners up. You can sign up for these events on the day. There will be time before the event to play the game in your own time. A rules overview will be provided to all contestants before the game starts.
+
+To learn more about each game please head to Boardgamegeek:
+
+1. TTR Poland: https\://boardgamegeek.com/boardgameexpansion/283595/ticket-to-ride-map-collection-612-poland  
+2. Flamme Rouge: https\://boardgamegeek.com/boardgame/199478/flamme-rouge  
+3. Metro: https\://boardgamegeek.com/boardgame/559/metro
+
+## (4) Other Competitions during the day
+
+There will be at least 3 other comps happening during the day.
+
+1. In the reception area there will be a “Guess the number” game  
+2. Throughout the day, “Santa’s lost parcels” will be won throughout the day, and if they don’t all go then they will be available at the raffle. There are 19 of these lost parcels  
+3. There will be an all day challenge that you will be given as you receive your lanyard 
+
+## (5) Play brand new games whilst meeting their Designers
+
+On the day there will be 6 brand new games that you’ll be able to try. Below are the times you’ll be able to play and meet the designer 
+
+### Videography (11am \- 1.30pm)
+
+Videography is a fast card-shedding game about your favourite stories. Play cards based on the characters, settings, genre and key elements in movies, TV shows, anime, novels and other pieces of narrative media. There is no turn order in Videography, jump in and play a card at any time. The first player to play all their cards wins.
+
+# 
+
+### Digbone\! (11am \- 1pm)
+
+You are a dog. You love bones\! Dig through the cards and be the first dog to collect the bones. But be careful, the other dogs are just one card away from finding a bone. Digbone\! is a card game for 2-4 players. Players will take turns playing a card to one of two piles. This will let them dig through the opposite pile in search of the valuable Bone cards. First player to add the required number of Bone cards to their hand wins.
+
+### 
+
+### Coaster Kingdom (1pm \- 3.30pm)
+
+Build your own roller coasters, then jump aboard for a ride. Play cards to create new coasters or expand the ones you have. Every ride earns points and you also get points when other players ride your coasters too\! Build the biggest attractions and make your park the place everyone wants to visit. Can you build the kingdom’s most popular coaster?
+
+### Island Heights (3.30pm \- 6pm)
+
+In Island Heights, players take turns placing tiles to grow the island and building houses for their village. Residents prefer houses high up on the island, close to their neighbours, and adjacent to fields. Each turn you’re simply placing a tile and a die, but it grows into a geometric puzzle to position your houses, gain or block scoring opportunities, and gather stones to build ever higher. Can you create the happiest village on the island?
+
+### Gem Drop (4pm \- 6pm)
+
+Collecting precious gems is your calling. It’s fun, and easy to do. You just pick them up and pop them into your bag. Unfortunately you aren’t the only one. Everyone else wants gems too. And they’ll play dirty to get them, like throwing sand into your bag to make less room for gems. In Gem Drop you choose a gem configuration from a selection, draw it into your bag, and create sets of linked gems to send sand to your opponents bags. Fill your bag so you can’t fit a gem in and you bust. Last collector standing wins\! 
+
+## 
+
