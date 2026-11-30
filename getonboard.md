@@ -69,9 +69,9 @@ Each tournament will have prizes for the winners and runners up. You can sign up
 
 To learn more about each game please head to Boardgamegeek:
 
-1. TTR Poland: https\://boardgamegeek.com/boardgameexpansion/283595/ticket-to-ride-map-collection-612-poland  
-2. Flamme Rouge: https\://boardgamegeek.com/boardgame/199478/flamme-rouge  
-3. Metro: https\://boardgamegeek.com/boardgame/559/metro
+1. TTR Poland: [https\://boardgamegeek.com/boardgameexpansion/283595/ticket-to-ride-map-collection-612-poland](https://boardgamegeek.com/boardgameexpansion/283595/ticket-to-ride-map-collection-612-poland)  
+2. Flamme Rouge: [https\://boardgamegeek.com/boardgame/199478/flamme-rouge](https://boardgamegeek.com/boardgame/199478/flamme-rouge)  
+3. Metro: [https\://boardgamegeek.com/boardgame/559/metro](https://boardgamegeek.com/boardgame/559/metro)
 
 ## (4) Other competitions during the day
 
