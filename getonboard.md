@@ -28,7 +28,7 @@
 
 | 11am | Welcome aboard \- Doors open |
 | :---- | :---- |
-| 11am \- 6pm | **Meet and Play** with the designers of:<br>  Videography (11am \- 1.30pm)<br> Digbone (11am \- 1pm)<br> Coaster Kingdom (1pm \- 3.30pm)<br> Island Heights (3.30pm \- 6pm)<br> Gem Drop (4pm \- 6pm) |
+| 11am \- 6pm | **Meet and Play** with the designers of:<br>  [Videography](https://abgg.au/getonboard#videography-11am---130pm) (11am \- 1.30pm)<br> [Digbone](https://abgg.au/getonboard#digbone-11am---1pm) (11am \- 1pm)<br> [Coaster Kingdom](https://abgg.au/getonboard#coaster-kingdom-1pm---330pm) (1pm \- 3.30pm)<br> [Island Heights](https://abgg.au/getonboard#island-heights-330pm---6pm) (3.30pm \- 6pm)<br> [Gem Drop](https://abgg.au/getonboard#gem-drop-4pm---6pm) (4pm \- 6pm) |
 | 11am \- 7pm | **Enter the Raffle** \- many great prizes donated by Asmodee, Board Game Master, The Lost Dice, Games World, ABGG attendees and ABGG |
 | 11.30am | **Announcements (Stage)** <br> We’ll kick things off with some important info about the day. |
 | 1pm \- 8pm | **Blood on the Clocktower (Backroom)** <br> This is a hidden-role social deduction game for 5 to 20 players (plus a Storyteller). Set in the haunted town of Ravenswood Bluff, players split into Good and Evil teams to deduce and execute the Demon before evil takes *Created by Steven Medway and published by The Pandemonium Institute.* |
