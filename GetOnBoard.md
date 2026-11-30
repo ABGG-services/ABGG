@@ -40,7 +40,7 @@
 
 ##  (2) Raffle Prizes and Cost
 
-![Prizes](/images/Prizes.jpg)
+<p align="center"><img src="/images/Prizes.jpg" alt="Prizes"></p>
 
 **Cost per ticket:** 1 for \$5 OR 3 for \$10
 
@@ -57,7 +57,7 @@ The prizes include (In no particular order):
 
 ## (3) Enter any of the 3 Tournaments
 
-![Tournament](/images/Tournament.jpg)
+<p align="center"><img src="/images/Tournament.jpg" alt="Prizes"></p>
 
 There will be 3 Tournaments during the day:
 
