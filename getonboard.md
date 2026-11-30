@@ -33,7 +33,7 @@
 | 11.30am | **Announcements (Stage)** <br> We’ll kick things off with some important info about the day. |
 | 1pm \- 8pm | **Blood on the Clocktower (Backroom)** <br> This is a hidden-role social deduction game for 5 to 20 players (plus a Storyteller). Set in the haunted town of Ravenswood Bluff, players split into Good and Evil teams to deduce and execute the Demon before evil takes *Created by Steven Medway and published by The Pandemonium Institute.* |
 | 12.45pm \- 7.30pm | **Take part in any of these tournaments (Stage):** <br> Ticket to Ride Poland (1pm start)<br> Flamme Rouge (2.30pm start)<br> Metro (6pm start)<br> Please meet 15 mins before comp begins |
-| 5pm | **Pizza Delivery\! (Dining Carriage/ Kitchen)**  <br> Dinner’s here\! Grab a slice and recharge for the evening fun.  |
+| 5pm | **Pizza delivery\! (Dining Carriage/ Kitchen)**  <br> Dinner’s here\! Grab a slice and recharge for the evening fun.  |
 | 7:30pm | **Announcements and Prizes (Stage)**  <br> Jar Guess Results: Find out how close (or far\!) you were.<br> Main Raffle Draw: Raffle winners will be announced |
 | 8pm | **Late Night Express board game (Backroom)**  <br> Two Rooms and a Boom |
 | 10:00pm | **This event terminates here**  <br>Thank you and Goodbye\! |
