@@ -57,6 +57,8 @@ The prizes include (In no particular order):
 
 ## (3) Enter any of the 3 Tournaments
 
+![Tournament](/images/Tournament.jpg)
+
 There will be 3 Tournaments during the day will be:
 
 * Poland (Ticket to Ride) @ 1pm start  
