@@ -59,7 +59,7 @@ The prizes include (In no particular order):
 
 ![Tournament](/images/Tournament.jpg)
 
-There will be 3 Tournaments during the day will be:
+There will be 3 Tournaments during the day:
 
 * Poland (Ticket to Ride) @ 1pm start  
 * Flamme Rouge (6 Pairs) @ 2.30pm start  
