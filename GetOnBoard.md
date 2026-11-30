@@ -28,7 +28,7 @@
 
 | 11am | Welcome aboard \- Doors open |
 | :---- | :---- |
-| 11am \- 6pm | **Meet and Play** with the designers of:<br>  Videography (11am \- 1.30pm)<br> Digbone (11am \- 1pm)<br> Coaster Kingdom (1pm \- 3.30pm)<br> *TBC on the day* (1.30pm \- 4pm)<br> Island Heights (3.30pm \- 6pm)<br> Gem Drop (4pm \- 6pm) |
+| 11am \- 6pm | **Meet and Play** with the designers of:<br>  Videography (11am \- 1.30pm)<br> Digbone (11am \- 1pm)<br> Coaster Kingdom (1pm \- 3.30pm)<br> Island Heights (3.30pm \- 6pm)<br> Gem Drop (4pm \- 6pm) |
 | 11am \- 7pm | **Enter the Raffle** \- many great prizes donated by Asmodee, Board Game Master, The Lost Dice, Games World, ABGG attendees and ABGG |
 | 11.30am | **Announcements (Stage)** <br> We’ll kick things off with some important info about the day. |
 | 1pm \- 8pm | **Blood on the Clocktower (Backroom)** <br> This is a hidden-role social deduction game for 5 to 20 players (plus a Storyteller). Set in the haunted town of Ravenswood Bluff, players split into Good and Evil teams to deduce and execute the Demon before evil takes *Created by Steven Medway and published by The Pandemonium Institute.* |
