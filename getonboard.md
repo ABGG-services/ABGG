@@ -73,7 +73,7 @@ To learn more about each game please head to Boardgamegeek:
 2. Flamme Rouge: https\://boardgamegeek.com/boardgame/199478/flamme-rouge  
 3. Metro: https\://boardgamegeek.com/boardgame/559/metro
 
-## (4) Other Competitions during the day
+## (4) Other competitions during the day
 
 There will be at least 3 other comps happening during the day.
 
@@ -81,7 +81,7 @@ There will be at least 3 other comps happening during the day.
 2. Throughout the day, “Santa’s lost parcels” will be won throughout the day, and if they don’t all go then they will be available at the raffle. There are 19 of these lost parcels  
 3. There will be an all day challenge that you will be given as you receive your lanyard 
 
-## (5) Play brand new games whilst meeting their Designers
+## (5) Play brand new games whilst meeting their designers
 
 On the day there will be 6 brand new games that you’ll be able to try. Below are the times you’ll be able to play and meet the designer 
 
