@@ -18,11 +18,11 @@
 
 # Contents
 
-1. Schedule  
-2. Raffle prizes and cost  
-3. Enter any of the 3 tournaments  
-4. Other competitions during the day  
-5. Play brand new games whilst meeting their Designers
+1. [Schedule](https://abgg.au/getonboard#1-schedule)  
+2. [Raffle prizes and cost](https://abgg.au/getonboard#2-raffle-prizes-and-cost)
+3. [Enter any of the 3 tournaments](https://abgg.au/getonboard#3-enter-any-of-the-3-tournaments)
+4. [Other competitions during the day](https://abgg.au/getonboard#4-other-competitions-during-the-day)
+5. [Play brand new games whilst meeting their designers](https://abgg.au/getonboard#5-play-brand-new-games-whilst-meeting-their-designers)
 
 ## (1) Schedule
 
