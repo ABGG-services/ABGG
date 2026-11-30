@@ -40,6 +40,8 @@
 
 ##  (2) Raffle Prizes and Cost
 
+![Prizes](/images/Prizes.jpg)
+
 **Cost per ticket:** 1 for \$5 OR 3 for \$10
 
 Thanks to the many contributors to this event’s Raffle, we now have **17 prizes**.  
