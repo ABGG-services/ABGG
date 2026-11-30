@@ -83,7 +83,7 @@ There will be at least 3 other comps happening during the day.
 
 ## (5) Play brand new games whilst meeting their designers
 
-On the day there will be 6 brand new games that you’ll be able to try. Below are the times you’ll be able to play and meet the designer 
+On the day there will be 5 brand new games that you’ll be able to try. Below are the times you’ll be able to play and meet the designer 
 
 ### Videography (11am \- 1.30pm)
 
