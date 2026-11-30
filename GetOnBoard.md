@@ -14,7 +14,7 @@
 
 **Cost:** Free event. Please bring money for the raffle and drinks ($2 a can). 
 
-**What to bring:** You can bring your own games or borrow others from the public area. Pizzas will be available from 5pm donated by the ABGG
+**What to bring:** You can bring your own games or borrow others from the public area. Pizzas will be available from 5pm donated by ABGG
 
 # Contents
 
