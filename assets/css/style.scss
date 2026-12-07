@@ -1,0 +1,5 @@
+scss
+---
+---
+@import "{{ site.theme }}";
+header, .markdown-body > h1:first-child { display: none; }
