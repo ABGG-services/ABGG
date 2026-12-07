@@ -6,7 +6,7 @@ These are all of the regular Adelaide Boardgame Group events around Adelaide.
 
 We also hold special events during the year and on most public holidays. 
 
-Please refer to the live calendar below for any changes to our usual schedule.
+[Please refer to the live calendar below for any changes to our usual schedule.](https://abgg.au/events.html#live-calendar)
 
 #### ↖️ North-West Meetup @ Parks (Free)  
 &nbsp;&nbsp;&nbsp;📅 Every Monday  
