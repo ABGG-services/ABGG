@@ -4,9 +4,7 @@
 
 These are all of the regular Adelaide Boardgame Group events around Adelaide.
 
-We also hold special events during the year and on most public holidays.
-
-**[Click here for our live list of events on Google calendar](https://calendar.google.com/calendar/embed?src=15cd857338d6a885773f1470e2ae5024da12186c9fe732ec0630444955bff6ea%40group.calendar.google.com&ctz=Australia%2FAdelaide) for the most up-to-date information.**
+We also hold special events during the year and on most public holidays. Please refer to the live calendar above for any changes to our usual schedule.
 
 #### ↖️ North-West Meetup @ Parks (Free)  
 &nbsp;&nbsp;&nbsp;📅 Every Monday  
@@ -32,3 +30,7 @@ We also hold special events during the year and on most public holidays.
 &nbsp;&nbsp;&nbsp;📅 Every Sunday  
 &nbsp;&nbsp;&nbsp;🕚 7pm - 🕕 10pm  
 &nbsp;&nbsp;&nbsp;🗺️ Meet on Discord for games using Boardgame Arena. See our [online game night guide](online-games.md) for more details
+
+This live calendar tracks any changes to our regular schedule.
+
+<iframe src="https://calendar.google.com/calendar/embed?src=15cd857338d6a885773f1470e2ae5024da12186c9fe732ec0630444955bff6ea%40group.calendar.google.com&ctz=Australia%2FAdelaide" style="border: 0" width="800" height="600" frameborder="0" scrolling="no"></iframe>
